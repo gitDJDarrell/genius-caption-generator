@@ -1,0 +1,5 @@
+jupyterlab==4.1.6          # UI + notebooks
+ipywidgets==8.1.2           # Sliders / interactive widgets
+requests==2.32.3            # Genius API queries
+python-dotenv==1.0.1        # API key management
+rich==13.7.1                # Debugging output
